@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """make.fun entry: Your Cat's Name and Why It's Called That: One Line.
 
-Writes the tournament-winning one-liner to /output/entry.txt.
+Writes the head-to-head panel-winning one-liner (v03) to /output/entry.txt.
 Deterministic: no randomness, no clock, no network, no input.
 The /output directory is created if missing and never deleted.
 """
@@ -9,9 +9,8 @@ The /output directory is created if missing and never deleted.
 import os
 
 ENTRY = (
-    "We call him Tuesday because the shelter wrote it on his card "
-    "on a Tuesday, and 2,555 mornings later he still hasn't learned "
-    "another name."
+    "We call him Sock because he's stolen forty-one single socks "
+    "since March, and he guards the pile under the bed like it's rent."
 )
 
 
